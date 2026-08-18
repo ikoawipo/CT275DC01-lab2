@@ -53,8 +53,8 @@ if ($has_access) {
                 </p>
                 <p>
                     <strong>Quản trị Trích dẫn:</strong>
-                    <a href="edit-quote.php?id=<?= urlencode($quote['id']) ?>">Sửa</a>
-                    <a href="delete-quote.php?id=<?= urlencode($quote['id']) ?>">Xóa</a>
+                    <a href="edit_quote.php?id=<?= urlencode($quote['id']) ?>">Sửa</a>
+                    <a href="delete_quote.php?id=<?= urlencode($quote['id']) ?>">Xóa</a>
                 </p>
             </div>
             <br>
