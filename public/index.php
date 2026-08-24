@@ -65,6 +65,8 @@ if ($pdo instanceof PDO) {
     <p>Không có trích dẫn nào để hiển thị.</p>
 <?php endif; ?>
 
+
+
 <p>
     <a href="index.php">Mới nhất</a> <->
         <a href="index.php?random=true">Ngẫu nhiên</a> <->
